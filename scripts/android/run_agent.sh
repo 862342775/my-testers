@@ -4,8 +4,6 @@
 # installs the app and hands the emulator to Claude Code. The agent's output
 # goes to results/ (encrypted later), never to the public log.
 
-export ANTHROPIC_BASE_URL="https://ai-proxy-us.unbing.cn"
-export ANTHROPIC_AUTH_TOKEN="${LLM_API_KEY}"
 
 
 
